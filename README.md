@@ -43,6 +43,4 @@ research-lab-management-system/
 
 Run the backend and frontend in separate terminals. The backend requires MongoDB and a private `.env` file; see the [backend setup guide](./rlms-backend/rlms-backend/README.md) for configuration and safe development seeding.
 
-## 🔒 Security note
 
-Never publish `.env` or paste secrets into source code. Use `.env.example` as the shareable configuration template.
