@@ -1,0 +1,236 @@
+{
+  "nav": {
+    "home": "Home",
+    "teams": "Teams",
+    "publications": "Publications",
+    "news": "News",
+    "dashboard": "Admin Dashboard",
+    "researcher": "Researcher Dashboard",
+    "my_dashboard": "My Dashboard",
+    "login": "Login",
+    "logout": "Logout"
+  },
+  "hero": {
+    "badge": "🔬 Leading Global Innovation",
+    "title": "Academic Research Lab: ",
+    "accent": "Advancing Knowledge",
+    "description": "Pioneering breakthrough research across multiple disciplines. Join us in shaping the future of innovation through scientific excellence and collaborative discovery.",
+    "explore": "Explore Teams",
+    "browse": "Browse Publications",
+    "stats": {
+      "teams": "Active Teams",
+      "publications": "Publications",
+      "projects": "Projects"
+    }
+  },
+  "identity": {
+    "title": "Laboratory Identity",
+    "subtitle": "Our foundation, purpose, and research directions that drive innovation and discovery.",
+    "mission": {
+      "title": "Mission",
+      "text": "To advance human knowledge through interdisciplinary research that bridges theoretical foundations with practical applications, fostering innovation that addresses global challenges and improves quality of life."
+    },
+    "vision": {
+      "title": "Vision",
+      "text": "To be a global leader in transformative research, creating breakthrough discoveries that redefine scientific paradigms and inspire the next generation of researchers and innovators."
+    },
+    "axes": {
+      "title": "Core Research Axes",
+      "list": [
+        "Artificial Intelligence & Machine Learning",
+        "Quantum Computing & Materials Science",
+        "Biotechnology & Computational Biology",
+        "Environmental Science & Sustainability"
+      ]
+    }
+  },
+  "news": {
+    "title": "Latest Lab News",
+    "subtitle": "Discover breakthroughs and research milestones.",
+    "viewAll": "View All News",
+    "award": "⭐ AWARD WINNER"
+  },
+  "newsletter": {
+    "title": "Stay Informed",
+    "description": "Subscribe to receive curated research insights, lab updates, and exclusive access to groundbreaking discoveries.",
+    "placeholder": "your.email@research.org",
+    "subscribe": "Subscribe"
+  },
+  "publications": {
+    "title": "Recent Publications",
+    "archive_title": "Publications Archive",
+    "archive_subtitle": "Scientific Output Database",
+    "subtitle": "Peer-reviewed research advancing the field",
+    "published_in": "Published in",
+    "count": "peer-reviewed contributions"
+  },
+  "sidebar": {
+    "filters": "Database Filters",
+    "year": "Publication Year",
+    "team": "Research Team",
+    "theme": "Scientific Theme",
+    "author": "Contributing Author",
+    "author_placeholder": "Search by author...",
+    "clear": "Clear All Filters",
+    "search_placeholder": "Search publications..."
+  },
+  "teams": {
+    "hero_badge": "Intellectual Hub",
+    "hero_title": "Research Teams",
+    "hero_subtitle": "Explore our multidisciplinary laboratories where theoretical physics meets computational biology.",
+    "hierarchy_title": "Teams & Members Hierarchy",
+    "hierarchy_subtitle": "Our organizational structure fostering collaboration and innovation",
+    "faculty": "Faculty",
+    "phd_students": "PhD Students",
+    "active_labs": "Active multidisciplinary labs",
+    "view_structure": "View Team Structure",
+    "load_more": "Load More Teams",
+    "search_placeholder": "Filter by focus or leader..."
+  },
+  "news_page": {
+    "dispatches": "The Latest Dispatches",
+    "insights": "Insights",
+    "research": "Research",
+    "breakthrough": "Major Breakthrough",
+    "explore": "Explore Document",
+    "read_archive": "Read Archive",
+    "symposium": "Annual Laboratory Symposium",
+    "symposium_desc": "Defining the next decade with pioneers in biology and astrophysics.",
+    "register": "Register for Event",
+    "gallery_title": "Media Gallery",
+    "gallery_subtitle": "Visual documentation of our research journey and laboratory life"
+  },
+  "common": {
+    "members": "Members",
+    "published": "Published",
+    "view_pdf": "View PDF",
+    "status": "Status",
+    "pending": "Pending Approval",
+    "approved": "Approved",
+    "rejected": "Refused"
+  },
+  "footer": {
+    "brand_name": "The Scholarly Pulse",
+    "tagline": "Advancing human knowledge through rigorous empirical research and multi-disciplinary collaboration.",
+    "resources": "Resources",
+    "research_portals": "Research Portals",
+    "archive": "Archive",
+    "institution": "Institution",
+    "legal_policy": "Legal Policy",
+    "ethics_committee": "Ethics Committee",
+    "connect": "Connect",
+    "contact": "Contact",
+    "rights": "All rights reserved."
+  },
+  "auth": {
+    "login_title": "Access the Pulse",
+    "register_title": "Create Your Account",
+    "login_subtitle": "Join the world's most elite intellectual collective.",
+    "register_subtitle": "Register for full access to our research portal.",
+    "login_tab": "Login",
+    "register_tab": "Register",
+    "full_name": "Full Name",
+    "affiliation": "Affiliation",
+    "email": "Email",
+    "password": "Password",
+    "confirm_password": "Confirm Password",
+    "keep_signed_in": "Keep me signed in",
+    "forgot_password": "Forgot Password?",
+    "sign_in": "Sign In",
+    "create_account": "Create Account",
+    "role": "Current Title / Role",
+    "inst_access": "Institutional Access?",
+    "inst_access_desc": "Log in via your university's portal for full access.",
+    "error_email_pw": "Please enter your email and password.",
+    "error_complete_fields": "Please complete all registration fields.",
+    "error_pw_match": "Passwords do not match.",
+    "placeholder_name": "Dr. Maya Chen",
+    "placeholder_inst": "e.g., University of Blida 1",
+    "placeholder_email": "name@example.com"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Administrative tools for managing research teams and publications",
+    "gen_report": "Generate Report",
+    "stats": {
+      "total_teams": "TOTAL TEAMS",
+      "researchers": "RESEARCHERS",
+      "publications": "PUBLICATIONS",
+      "active_projects": "ACTIVE PROJECTS",
+      "active": "Active",
+      "growth": "Growth",
+      "target": "Target: 1,200"
+    },
+    "analytics": {
+      "pub_by_year": "Publications by Year",
+      "team_dist": "Team Distribution"
+    },
+    "actions": {
+      "title": "Recent Administrative Actions",
+      "view_registry": "View Full Registry",
+      "team_added": "Team Added",
+      "team_added_desc": "Innovation Team registered successfully",
+      "pub_verified": "Publication Verified",
+      "pub_verified_desc": "Analysis of Sub-Atomic Resonance in Metals",
+      "member_reg": "New Member Registered",
+      "member_reg_desc": "Dr. Ahmed Hassan registered in AI Research Team",
+      "dash_updated": "Dashboard Updated",
+      "dash_updated_desc": "System statistics and analytics refreshed",
+      "today": "Today",
+      "yesterday": "Yesterday"
+    },
+    "tabs": {
+      "overview": "Overview",
+      "add_team": "Add Research Team",
+      "add_pub": "Add Publication",
+      "add_news": "Add News"
+    },
+    "forms": {
+      "team_title": "Add New Research Team",
+      "pub_title": "Add New Publication",
+      "news_title": "Add New News Article",
+      "team_name": "Team Name",
+      "focus": "Research Focus",
+      "focus_placeholder": "e.g., AI ETHICS, MACHINE LEARNING",
+      "description": "Description",
+      "leader": "Team Leader",
+      "leader_title": "Leader Title",
+      "leader_title_placeholder": "e.g., Principal Investigator",
+      "select_members": "Select Team Members",
+      "select_members_desc": "Choose from registered users who have logged into the system",
+      "selected_count": "selected",
+      "selected_members_list": "Selected Members",
+      "tags": "Research Tags (comma-separated)",
+      "tags_placeholder": "e.g., AI ETHICS, RESPONSIBLE AI",
+      "create_team": "Create Research Team",
+      "pub_name": "Publication Title",
+      "authors": "Authors",
+      "authors_placeholder": "Separate authors with commas",
+      "year": "Year",
+      "journal": "Journal",
+      "journal_placeholder": "Leave empty if conference",
+      "conference": "Conference",
+      "conf_placeholder": "Leave empty if journal",
+      "pdf_link": "PDF Link",
+      "doi": "DOI",
+      "select_team": "Select Team",
+      "themes": "Scientific Themes",
+      "themes_placeholder": "e.g., BIO-COGNITION, AI ETHICS",
+      "add_pub": "Add Publication",
+      "news_name": "News Title",
+      "date": "Date",
+      "category": "Category",
+      "select_cat": "Select Category",
+      "img_url": "Image URL",
+      "link_url": "Link URL",
+      "add_news": "Add News Article"
+    }
+  },
+  "leader_dashboard": {
+    "title": "Researcher Dashboard",
+    "subtitle": "Track your publication demands and submit new research entries for approval.",
+    "my_demands": "My Publication Demands",
+    "submit_demand": "Submit New Publication",
+    "add_success": "Publication demand submitted successfully! It is now pending admin review."
+  }
+}

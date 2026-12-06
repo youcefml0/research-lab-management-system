@@ -1,0 +1,139 @@
+/* ============================================
+   TEAMS PAGE STYLES
+   ============================================ */
+
+.teams-page {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.team-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.team-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #0a0e27 0%, #1e90ff 50%, #0d47a1 100%);
+}
+
+.team-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 1rem;
+}
+
+.team-badge {
+  background: linear-gradient(135deg, #00d96f 0%, #00ff88 100%);
+  color: #0a0e27;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.team-leader,
+.team-focus,
+.team-members,
+.team-projects {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.label {
+  font-weight: 700;
+  color: var(--primary);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.leader-name {
+  font-size: 1.1rem;
+  color: var(--text-dark);
+  font-weight: 600;
+}
+
+.focus-text {
+  color: var(--dark-gray);
+  line-height: 1.6;
+}
+
+.member-count {
+  display: inline-block;
+  background: rgba(30, 144, 255, 0.1);
+  color: #1e90ff;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.members-list {
+  list-style: none;
+  padding: 1rem;
+  background: var(--light-gray);
+  border-radius: 8px;
+  margin: 0.5rem 0;
+}
+
+.member-item {
+  padding: 0.5rem 0;
+  color: var(--text-dark);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.member-item:last-child {
+  border-bottom: none;
+}
+
+.member-item::before {
+  content: '👤';
+  position: absolute;
+  left: 0;
+}
+
+.projects-text {
+  color: var(--dark-gray);
+  line-height: 1.6;
+}
+
+.team-card .btn {
+  align-self: flex-start;
+  margin-top: 0.5rem;
+}
+
+/* Hover Effects */
+.team-card:hover .card-title {
+  color: var(--accent);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .page-title {
+    font-size: 2rem;
+  }
+
+  .grid,
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .team-header {
+    flex-direction: column;
+  }
+}

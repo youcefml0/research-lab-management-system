@@ -1,0 +1,236 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "teams": "Équipes",
+    "publications": "Publications",
+    "news": "Actualités",
+    "dashboard": "Tableau de Bord Admin",
+    "researcher": "Tableau de Bord Chercheur",
+    "my_dashboard": "Mon Tableau de Bord",
+    "login": "Connexion",
+    "logout": "Déconnexion"
+  },
+  "hero": {
+    "badge": "🔬 Leader de l'Innovation Mondiale",
+    "title": "Laboratoire de Recherche Académique : ",
+    "accent": "Faire Progresser les Connaissances",
+    "description": "Pionnier de la recherche de pointe dans de multiples disciplines. Rejoignez-nous pour façonner l'avenir de l'innovation grâce à l'excellence scientifique et à la découverte collaborative.",
+    "explore": "Explorer les Équipes",
+    "browse": "Parcourir les Publications",
+    "stats": {
+      "teams": "Équipes Actives",
+      "publications": "Publications",
+      "projects": "Projets"
+    }
+  },
+  "identity": {
+    "title": "Identité du Laboratoire",
+    "subtitle": "Nos fondations, notre but et nos axes de recherche qui stimulent l'innovation et la découverte.",
+    "mission": {
+      "title": "Mission",
+      "text": "Faire progresser les connaissances humaines grâce à une recherche interdisciplinaire qui relie les fondements théoriques aux applications pratiques, favorisant l'innovation pour relever les défis mondiaux et améliorer la qualité de vie."
+    },
+    "vision": {
+      "title": "Vision",
+      "text": "Être un leader mondial de la recherche transformative, en créant des découvertes révolutionnaires qui redéfinissent les paradigmes scientifiques et inspirent la prochaine génération de chercheurs et d'innovateurs."
+    },
+    "axes": {
+      "title": "Axes de Recherche Principaux",
+      "list": [
+        "Intelligence Artificielle & Apprentissage Automatique",
+        "Informatique Quantique & Science des Matériaux",
+        "Biotechnologie & Biologie Computationnelle",
+        "Science Environnementale & Durabilité"
+      ]
+    }
+  },
+  "news": {
+    "title": "Dernières Actualités du Labo",
+    "subtitle": "Découvrez les percées et les jalons de la recherche.",
+    "viewAll": "Voir Toutes les Actualités",
+    "award": "⭐ PRIX D'EXCELLENCE"
+  },
+  "newsletter": {
+    "title": "Restez Informé",
+    "description": "Abonnez-vous pour recevoir des informations de recherche, des mises à jour du labo et un accès exclusif aux découvertes révolutionnaires.",
+    "placeholder": "votre.email@research.org",
+    "subscribe": "S'abonner"
+  },
+  "publications": {
+    "title": "Publications Récentes",
+    "archive_title": "Archives des Publications",
+    "archive_subtitle": "Base de Données des Résultats Scientifiques",
+    "subtitle": "Recherche évaluée par des pairs faisant progresser le domaine",
+    "published_in": "Publié dans",
+    "count": "contributions évaluées par des pairs"
+  },
+  "sidebar": {
+    "filters": "Filtres de la Base de Données",
+    "year": "Année de Publication",
+    "team": "Équipe de Recherche",
+    "theme": "Thème Scientifique",
+    "author": "Auteur Participant",
+    "author_placeholder": "Chercher par auteur...",
+    "clear": "Effacer Tous les Filtres",
+    "search_placeholder": "Rechercher des publications..."
+  },
+  "teams": {
+    "hero_badge": "Pôle Intellectuel",
+    "hero_title": "Équipes de Recherche",
+    "hero_subtitle": "Explorez nos laboratoires multidisciplinaires où la physique théorique rencontre la biologie computationnelle.",
+    "hierarchy_title": "Hiérarchie des Équipes et Membres",
+    "hierarchy_subtitle": "Notre structure organisationnelle favorisant la collaboration et l'innovation",
+    "faculty": "Faculté",
+    "phd_students": "Étudiants en Doctorat",
+    "active_labs": "Laboratoires multidisciplinaires actifs",
+    "view_structure": "Voir la Structure de l'Équipe",
+    "load_more": "Charger Plus d'Équipes",
+    "search_placeholder": "Filtrer par focus ou leader..."
+  },
+  "news_page": {
+    "dispatches": "Les Dernières Dépêches",
+    "insights": "Ressources",
+    "research": "Recherche",
+    "breakthrough": "Percée Majeure",
+    "explore": "Explorer le Document",
+    "read_archive": "Lire l'Archive",
+    "symposium": "Symposium Annuel du Laboratoire",
+    "symposium_desc": "Définir la prochaine décennie avec des pionniers en biologie et en astrophysique.",
+    "register": "S'inscrire à l'Événement",
+    "gallery_title": "Galerie Média",
+    "gallery_subtitle": "Documentation visuelle de notre parcours de recherche et de la vie au laboratoire"
+  },
+  "common": {
+    "members": "Membres",
+    "published": "Publié",
+    "view_pdf": "Voir le PDF",
+    "status": "Statut",
+    "pending": "En attente d'approbation",
+    "approved": "Approuvé",
+    "rejected": "Refusé"
+  },
+  "footer": {
+    "brand_name": "L'Impulsion Savante",
+    "tagline": "Faire progresser les connaissances humaines grâce à une recherche empirique rigoureuse et une collaboration multidisciplinaire.",
+    "resources": "Ressources",
+    "research_portals": "Portails de Recherche",
+    "archive": "Archives",
+    "institution": "Institution",
+    "legal_policy": "Politique Juridique",
+    "ethics_committee": "Comité d'Éthique",
+    "connect": "Contact",
+    "contact": "Contact",
+    "rights": "Tous droits réservés."
+  },
+  "auth": {
+    "login_title": "Accéder à l'Impulsion",
+    "register_title": "Créer Votre Compte",
+    "login_subtitle": "Rejoignez le collectif intellectuel le plus élite au monde.",
+    "register_subtitle": "Inscrivez-vous pour un accès complet à notre portail de recherche.",
+    "login_tab": "Connexion",
+    "register_tab": "Inscription",
+    "full_name": "Nom Complet",
+    "affiliation": "Affiliation",
+    "email": "E-mail",
+    "password": "Mot de Passe",
+    "confirm_password": "Confirmer le Mot de Passe",
+    "keep_signed_in": "Rester connecté",
+    "forgot_password": "Mot de passe oublié ?",
+    "sign_in": "Se Connecter",
+    "create_account": "Créer un Compte",
+    "role": "Titre / Rôle Actuel",
+    "inst_access": "Accès Institutionnel ?",
+    "inst_access_desc": "Connectez-vous via le portail de votre université pour un accès complet.",
+    "error_email_pw": "Veuillez entrer votre email et votre mot de passe.",
+    "error_complete_fields": "Veuillez remplir tous les champs d'inscription.",
+    "error_pw_match": "Les mots de passe ne correspondent pas.",
+    "placeholder_name": "Dr. Maya Chen",
+    "placeholder_inst": "ex: Université de Blida 1",
+    "placeholder_email": "nom@exemple.com"
+  },
+  "dashboard": {
+    "title": "Tableau de Bord",
+    "subtitle": "Outils administratifs pour la gestion des équipes de recherche et des publications",
+    "gen_report": "Générer le Rapport",
+    "stats": {
+      "total_teams": "TOTAL ÉQUIPES",
+      "researchers": "CHERCHEURS",
+      "publications": "PUBLICATIONS",
+      "active_projects": "PROJETS ACTIFS",
+      "active": "Actif",
+      "growth": "Croissance",
+      "target": "Objectif : 1 200"
+    },
+    "analytics": {
+      "pub_by_year": "Publications par Année",
+      "team_dist": "Distribution des Équipes"
+    },
+    "actions": {
+      "title": "Actions Administratives Récentes",
+      "view_registry": "Voir le Registre Complet",
+      "team_added": "Équipe Ajoutée",
+      "team_added_desc": "Équipe d'Innovation enregistrée avec succès",
+      "pub_verified": "Publication Vérifiée",
+      "pub_verified_desc": "Analyse de la Résonance Subatomique des Métaux",
+      "member_reg": "Nouveau Membre Enregistré",
+      "member_reg_desc": "Dr. Ahmed Hassan enregistré dans l'Équipe de Recherche en IA",
+      "dash_updated": "Tableau de Bord Mis à Jour",
+      "dash_updated_desc": "Statistiques et analyses du système actualisées",
+      "today": "Aujourd'hui",
+      "yesterday": "Hier"
+    },
+    "tabs": {
+      "overview": "Aperçu",
+      "add_team": "Ajouter Équipe",
+      "add_pub": "Ajouter Publication",
+      "add_news": "Ajouter Actualité"
+    },
+    "forms": {
+      "team_title": "Ajouter une Nouvelle Équipe de Recherche",
+      "pub_title": "Ajouter une Nouvelle Publication",
+      "news_title": "Ajouter un Nouvel Article d'Actualité",
+      "team_name": "Nom de l'Équipe",
+      "focus": "Axe de Recherche",
+      "focus_placeholder": "ex: ÉTHIQUE DE L'IA, APPRENTISSAGE AUTOMATIQUE",
+      "description": "Description",
+      "leader": "Chef d'Équipe",
+      "leader_title": "Titre du Leader",
+      "leader_title_placeholder": "ex: Chercheur Principal",
+      "select_members": "Sélectionner les Membres",
+      "select_members_desc": "Choisissez parmi les utilisateurs enregistrés connectés au système",
+      "selected_count": "sélectionnés",
+      "selected_members_list": "Membres Sélectionnés",
+      "tags": "Tags de Recherche (séparés par des virgules)",
+      "tags_placeholder": "ex: ÉTHIQUE DE L'IA, IA RESPONSABLE",
+      "create_team": "Créer l'Équipe de Recherche",
+      "pub_name": "Titre de la Publication",
+      "authors": "Auteurs",
+      "authors_placeholder": "Séparez les auteurs par des virgules",
+      "year": "Année",
+      "journal": "Journal",
+      "journal_placeholder": "Laissez vide si conférence",
+      "conference": "Conférence",
+      "conf_placeholder": "Laissez vide si journal",
+      "pdf_link": "Lien PDF",
+      "doi": "DOI",
+      "select_team": "Sélectionner Équipe",
+      "themes": "Thèmes Scientifiques",
+      "themes_placeholder": "ex: BIO-COGNITION, ÉTHIQUE DE L'IA",
+      "add_pub": "Ajouter la Publication",
+      "news_name": "Titre de l'Actualité",
+      "date": "Date",
+      "category": "Catégorie",
+      "select_cat": "Sélectionner la Catégorie",
+      "img_url": "URL de l'Image",
+      "link_url": "URL du Lien",
+      "add_news": "Ajouter l'Article"
+    }
+  },
+  "leader_dashboard": {
+    "title": "Tableau de Bord Chercheur",
+    "subtitle": "Suivez vos demandes de publication et soumettez de nouvelles entrées pour approbation.",
+    "my_demands": "Mes Demandes de Publication",
+    "submit_demand": "Soumettre une Publication",
+    "add_success": "Demande de publication soumise avec succès ! Elle est en attente de révision par l'administrateur."
+  }
+}
